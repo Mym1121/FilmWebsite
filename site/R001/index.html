@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>台州海边 - Film Archive</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header>
+  <a class="back" href="../index.html">&larr; 全部胶卷</a>
+  <h1>R001</h1>
+  <p class="meta"><span>Kodak Gold 200</span><span>Olympus OM-1</span><span>2026-06</span></p>
+  <p class="notes">这卷是示例数据，扫描完成后删掉 sample_data 文件夹即可，然后把自己的照片按 R001、R002 这样分文件夹放好。</p>
+</header>
+<main class="grid">
+<figure class="item"><img src="thumbs/1.jpg" data-full="photos/1.jpg" alt="R001-1" loading="lazy"><figcaption>1</figcaption></figure>
+<figure class="item"><img src="thumbs/2.jpg" data-full="photos/2.jpg" alt="R001-2" loading="lazy"><figcaption>2</figcaption></figure>
+<figure class="item"><img src="thumbs/3.jpg" data-full="photos/3.jpg" alt="R001-3" loading="lazy"><figcaption>3</figcaption></figure>
+</main>
+<div class="lightbox" id="lightbox" hidden>
+  <img id="lbImg" src="" alt="">
+  <button class="lb-btn lb-prev" id="lbPrev" aria-label="prev">&lsaquo;</button>
+  <button class="lb-btn lb-next" id="lbNext" aria-label="next">&rsaquo;</button>
+  <button class="lb-close" id="lbClose" aria-label="close">&times;</button>
+  <div class="lb-counter" id="lbCounter"></div>
+</div>
+<script src="../js/gallery.js"></script>
+</body>
+</html>
